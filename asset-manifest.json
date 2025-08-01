@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/To-do-list-Jest-Testes/static/css/main.a69bfb30.css",
+    "main.js": "/To-do-list-Jest-Testes/static/js/main.eb3452f8.js",
+    "index.html": "/To-do-list-Jest-Testes/index.html",
+    "main.a69bfb30.css.map": "/To-do-list-Jest-Testes/static/css/main.a69bfb30.css.map",
+    "main.eb3452f8.js.map": "/To-do-list-Jest-Testes/static/js/main.eb3452f8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a69bfb30.css",
+    "static/js/main.eb3452f8.js"
+  ]
+}
